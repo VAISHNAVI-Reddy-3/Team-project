@@ -1,0 +1,96 @@
+/* FULL SCREEN CENTERED HERO */
+.welcome-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  background-image: url("../assets/travel.png");
+  background-size: cover;        /* makes it fill screen */
+  background-position: center;   /* centers image */
+  background-repeat: no-repeat;
+}
+
+/* CONTENT BOX */
+.welcome-content {
+  max-width: 600px;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* TITLE */
+.welcome-content h1 {
+  font-size: 52px;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+/* SUBTITLE */
+.welcome-content p {
+  font-size: 20px;
+  margin-bottom: 40px;
+  opacity: 0.9;
+}
+
+/* BUTTON GROUP */
+.welcome-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* BUTTON STYLE */
+.welcome-buttons button {
+  padding: 12px 30px;
+  border-radius: 30px;
+  border: none;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* PRIMARY BUTTON */
+.home-btn {
+  background: white;
+  color: #2a5298;
+}
+
+.home-btn:hover {
+  background: #f0f0f0;
+}
+
+/* LOGIN BUTTON */
+.login-btn {
+  background: transparent;
+  border: 2px solid white;
+  color: black;
+}
+
+.login-btn:hover {
+  background: white;
+  color: #2a5298;
+}
+
+/* SIGNUP BUTTON */
+.signup-btn {
+  background:white;
+  color: black;
+}
+
+.signup-btn:hover {
+  background: white;
+}
+
+/* SIMPLE FADE ANIMATION */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,79 @@
+.signup-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background-image: url("../assets/signup-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+/* Soft pastel overlay */
+.signup-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(173, 216, 230, 0.6),
+    rgba(255, 182, 193, 0.6)
+  );
+}
+
+.signup-card {
+  position: relative;
+  z-index: 2;
+  width: 400px;
+  padding: 40px;
+  border-radius: 25px;
+
+  backdrop-filter: blur(15px);
+  background: rgba(255, 255, 255, 0.25);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+
+  text-align: center;
+}
+
+.signup-card h2 {
+  margin-bottom: 10px;
+}
+
+.signup-card p {
+  margin-bottom: 25px;
+  color: #444;
+}
+
+.signup-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+}
+
+.signup-card button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: white;
+  transition: 0.3s ease;
+}
+
+.signup-card button:hover {
+  transform: scale(1.05);
+}
+
+.login-link span {
+  color: #2575fc;
+  cursor: pointer;
+  font-weight: 500;
+}
